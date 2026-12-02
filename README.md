@@ -1,46 +1,20 @@
-# Savindu Akash Portfolio
+# Savindu Akash · Portfolio v2
 
-Welcome to my personal portfolio website!  
-I'm **Savindu Akash**, an undergraduate pursuing a **BSc Hons in Information Systems** at **Sabaragamuwa University of Sri Lanka**.  
-As a cybersecurity enthusiast, this site showcases my skills in **Networking, Linux, Python, SQL, C, HTML, CSS, and JavaScript**, along with projects in **cybersecurity and programming**.
+A static Information Systems portfolio covering Digital Marketing, Business Analysis, Web Development and IT Support.
 
----
+Open `index.html` in your browser, or run this command from the v2 folder and open [the local preview](http://127.0.0.1:8766/).
 
-## 📑 Table of Contents
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies](#technologies)
-  
----
+```sh
+python3 -m http.server 8766 --bind 127.0.0.1
+```
 
-## 🔎 Overview
-This is a **modern, responsive portfolio website** built to highlight my academic journey, technical skills, and projects in **cybersecurity and software development**.  
-The site includes sections for **About, Portfolio, and Contact**, with a focus on **accessibility, performance, and user experience**.  
-It also supports **light/dark themes, Progressive Web App (PWA) functionality, and lazy-loaded images**.
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Homepage, project cards and contact details |
+| `styles.css` | Shared styles for the homepage and case studies |
+| `script.js` | Navigation, theme toggle and portfolio filters |
+| `images/` | Homepage background and profile photo |
+| `projects/` | Case studies, project notes and screenshots by category |
+| `savindu-akash-cv.pdf` | Downloadable CV |
 
----
-
-## ✨ Features
-- **Responsive Design**: Optimized for mobile, tablet, and desktop devices.  
-- **Theme Toggle**: Switch between light and dark themes with persistent storage using `localStorage`.  
-- **Lazy Loading**: Images load only when visible to improve performance.  
-- **PWA Support**: Installable as an app with offline capabilities (`manifest.json`, `service-worker.js`).  
-- **Accessibility**: ARIA attributes for navigation and forms, ensuring screen reader compatibility.  
-- **SEO Optimized**: Meta tags for search engine visibility & social sharing (Open Graph, Twitter Cards).  
-- **Portfolio Showcase**: Displays projects like network security tools, Linux automation scripts, and secure web apps.  
-- **Contact Form**: Simulated form submission with input sanitization (ready for EmailJS integration).  
-- **Resume Download**: Button to download my resume in PDF format.  
-- **Animations**: Smooth scroll animations, hover effects, and particle effects in the hero section.  
-- **Social Media Links**: Footer links to Facebook, Twitter, Instagram, LinkedIn, and GitHub.  
-
----
-
-## 🛠️ Technologies
-- **HTML5**: Semantic structure for accessibility and SEO.  
-- **CSS3**: Custom styles with CSS variables, responsive grid, and animations.  
-- **JavaScript (Vanilla JS)**: Interactivity, Typed.js for animated text, IntersectionObserver for lazy loading.  
-- **Remixicon**: Icons for skills and social media.  
-- **PWA**: Service worker + manifest for offline support.  
-- **Fonts**: Poppins (Google Fonts) for a modern look.  
-
----
+See [the maintenance guide](PORTFOLIO-GUIDE.md) for project updates and GitHub Pages setup.
